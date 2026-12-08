@@ -17,19 +17,25 @@
   </header>
 
   <h1>Delete Your Data</h1>
-  <p class="meta">Applies to all games by RedStep Games, including <strong>Tilemancer: Triple Match</strong> · Last updated: November 30, 2026</p>
+  <p class="meta">Applies to all games by RedStep Games, including <strong>Tilemancer: Triple Match</strong> · Last updated: December 8, 2026</p>
 
   <div class="card">
     <strong>Our games have no accounts.</strong> Your game progress is stored only on your device. Analytics data collected by our service providers can be deleted on request, as described below.
   </div>
 
   <h2>Delete your data from inside the game</h2>
-  <p>In <em>Tilemancer: Triple Match</em> (version 1.0.4 and later): <strong>Settings → Purchases and privacy → Delete my data</strong>.
-    After you confirm, the game deletes your progress and settings on this device, asks Unity Analytics to delete the analytics
-    data linked to your device, stops sending events to GameAnalytics, resets your ad consent and closes. Purchases can be restored afterwards.
-    To have GameAnalytics records deleted too, also send us the e-mail below.</p>
+  <p>In <em>Tilemancer: Triple Match</em>: <strong>Settings → Purchases and privacy → Delete my data</strong>.</p>
+  <p><strong>Version 1.0.6 and later:</strong> after you confirm, the game first sends us a deletion request (your analytics ID,
+    game version and platform), so we can have your records deleted from GameAnalytics — you don't need to e-mail us.
+    This needs an internet connection: without it, or if the request can't be sent, nothing is deleted and the game asks you to try again.
+    Once the request is received, the game asks Unity Analytics to delete the analytics data linked to your device, then erases all of
+    its data on this device (progress, settings, ad consent, analytics IDs) and closes. Purchases can be restored afterwards.</p>
+  <p><strong>Versions 1.0.4 – 1.0.5:</strong> the button deletes your progress and settings on this device, asks Unity Analytics to delete
+    your analytics data, stops sending events to GameAnalytics, resets your ad consent and closes. To have GameAnalytics records deleted
+    too, also send us the e-mail below.</p>
 
-  <h2>How to request deletion</h2>
+  <h2>How to request deletion without the game</h2>
+  <p>If you no longer have the game installed, use an older version, or prefer e-mail:</p>
   <ol>
     <li>Send an e-mail to <a href="mailto:redstepgames@gmail.com?subject=Data%20deletion%20request">redstepgames@gmail.com</a> with the subject <strong>"Data deletion request"</strong>.</li>
     <li>Write the name of the game (for example, <em>Tilemancer: Triple Match</em>) and your device model.</li>
@@ -42,6 +48,7 @@
     <li>Gameplay analytics linked to your device (levels played, in-game events, purchase records, crash and performance reports) held by GameAnalytics and Unity Analytics.</li>
     <li>Advertising data linked to your device in the ad services we use, where they support deletion requests.</li>
     <li>Our e-mail correspondence with you, once your request is closed.</li>
+    <li>The in-game deletion request itself, once the deletion has been completed.</li>
   </ul>
 
   <h2>What is kept</h2>
